@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>بحر في كيلوبايت</title>
+<meta name="description" content="اكتب بيت شعر واعرف بحره. برنامج كامل بحجم 1011 بايت، يعمل داخل المتصفح.">
+<meta property="og:title" content="وش بحر بيتك؟">
+<meta property="og:description" content="برنامج كامل بحجم 1011 بايت يعرف بحر بيت الشعر من بين 14 بحرًا.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://thecodby.github.io/bahr-1kb/">
+<meta property="og:image" content="https://thecodby.github.io/bahr-1kb/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='20' cy='16' r='11' fill='%23d6202b'/%3E%3Ccircle cx='4.5' cy='16' r='3' fill='none' stroke='%23888' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;700&family=Amiri:wght@700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#161213);--ink:light-dark(#141414,#f6f1ef);--soft:light-dark(#686263,#aba2a1);--red:light-dark(#d6202b,#ff4a50);--line:light-dark(#141414,#f6f1ef);--rule:light-dark(#e4dfdd,#383132)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.8 Alexandria,"Geeza Pro",Tahoma,sans-serif;overflow-x:clip}
+main,.in{max-width:1080px;margin:auto;padding-inline:clamp(18px,5vw,48px)}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:18px}header b{font-weight:700}
+a{color:inherit;text-underline-offset:5px;text-decoration-thickness:1px}
+h1{font-size:clamp(34px,6.4vw,52px);line-height:1.25;margin:clamp(12px,4vw,36px) 0 20px;font-weight:700}
+h2{font-size:clamp(24px,3.6vw,32px);line-height:1.35;margin:0 0 14px}
+label{font-size:14px;color:var(--soft);display:block}
+.v{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:12px 40px}
+input{width:100%;border:0;border-bottom:2px solid var(--line);border-radius:0;background:none;color:inherit;font:700 clamp(23px,4vw,33px)/1.9 Amiri,serif;padding:0 0 4px}
+input:focus{outline:0;border-color:var(--red);box-shadow:0 2px 0 var(--red)}
+input::placeholder{color:var(--soft);opacity:.7}
+button,.btn{font:500 15px/1 Alexandria,sans-serif;min-height:44px;padding:0 16px;border-radius:99px;border:1.5px solid var(--rule);background:none;color:inherit;cursor:pointer;display:inline-flex;align-items:center;text-decoration:none}
+button:hover,.btn:hover{border-color:var(--ink)}:is(button,a):focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;align-items:center}
+#out{min-height:330px;margin-top:34px}
+.h{display:flex;flex-wrap:wrap;gap:16px 26px;padding-block:10px}
+.bs{display:flex;gap:4px;align-items:center;height:28px}.bs i{width:22px;height:22px;border-radius:50%;background:var(--red)}.bs i.q{width:9px;height:9px;background:none;border:2px solid var(--ink)}
+.w span{font:700 20px/1.9 Amiri,serif;display:block}
+.key{font-size:14px;color:var(--soft);display:flex;gap:8px 20px;flex-wrap:wrap;margin:6px 0 0}.key span{display:inline-flex;align-items:center;gap:7px}
+.name{font-size:clamp(58px,12vw,104px);font-weight:700;line-height:1.35;margin:12px 0 0}
+.sub{margin:0;font-size:18px}.note{margin:12px 0 0;max-width:62ch;color:var(--soft)}
+.go{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.band{background:#d6202b;color:#fff;margin-top:64px;padding-block:clamp(40px,7vw,76px)}
+.band pre{margin:0;direction:ltr;text-align:left;font:clamp(11px,1.6vw,15px)/1.55 ui-monospace,Menlo,monospace;white-space:pre-wrap;overflow-wrap:anywhere}
+.band p{max-width:62ch;margin:0 0 24px}.band .btn{border-color:#fff}
+.how{padding-block:clamp(40px,7vw,76px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:28px 44px}.how p{margin:0}.how h2{font-size:21px;margin-bottom:6px}
+footer{border-top:1px solid var(--rule);padding-block:24px 44px;font-size:14px;color:var(--soft)}
+</style>
+</head>
+<body>
+<main>
+<header><b>بحر في كيلوبايت</b><a href="https://github.com/TheCodby/bahr-1kb">الكود على GitHub</a></header>
+<h1>وش بحر بيتك؟</h1>
+<div class="v">
+<div><label for="a">الشطر الأول</label><input id="a" autocomplete="off" spellcheck="false" maxlength="140" placeholder="اكتب أو الصق البيت هنا"></div>
+<div><label for="b">الشطر الثاني</label><input id="b" autocomplete="off" spellcheck="false" maxlength="140"></div>
+</div>
+<div class="row" id="ex"></div>
+<div id="out" aria-live="polite"></div>
+</main>
+<section class="band"><div class="in"><h2>هذا البرنامج كامل</h2><p>1011 بايت من Python مع مكتبة numpy. نتيجته على 8316 بيتًا من اختبار MetRec الرسمي: <bdi>90.93%</bdi>. والصفحة تعيد نفس الحساب داخل متصفحك، وبيتك ما ينرسل لأي مكان.</p><pre id="src"></pre><div class="row"><a class="btn" href="https://github.com/TheCodby/bahr-1kb#challenge">تقدر تغلبه في 1024 بايت؟</a></div></div></section>
+<div class="in how">
+<div><h2>البحر نمط</h2><p>كل بحر ترتيب ثابت من المتحرك والساكن، مثل دقّات لها شكل يتكرر.</p></div>
+<div><h2>كل حرف احتمالات</h2><p>البرنامج تعلّم من أبيات كثيرة: الحرف غالبًا متحرك، أو ساكن، أو الاثنين، أو ما يُنطق.</p></div>
+<div><h2>أقرب نمط يفوز</h2><p>يقارن البيت مع أنماط 14 بحرًا، ويسمح بالزحافات، ثم يختار الأقرب.</p></div>
+</div>
+<footer class="in">ما يعرف المضارع والمقتضب، ويعطي جوابًا دائمًا حتى لو الكلام مو شعر. البيانات من <a href="https://github.com/ARBML/MetRec">MetRec</a>.</footer>
+<script src="engine.js"></script><script src="scan.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i),esc=s=>s.replace(/[&<>"]/g,c=>"&#"+c.charCodeAt()+";");
+const B=[["السريع","مستفعلن مستفعلن فاعلن"],["الكامل","متفاعلن متفاعلن متفاعلن"],["المتقارب","فعولن فعولن فعولن فعولن"],["المتدارك","فاعلن فاعلن فاعلن فاعلن"],["المنسرح","مستفعلن مفعولاتُ مفتعلن"],["المديد","فاعلاتن فاعلن فاعلاتن"],["المجتث","مستفعلن فاعلاتن"],["الرمل","فاعلاتن فاعلاتن فاعلن"],["البسيط","مستفعلن فاعلن مستفعلن فعلن"],["الخفيف","فاعلاتن مستفعلن فاعلاتن"],["الطويل","فعولن مفاعيلن فعولن مفاعلن"],["الوافر","مفاعلتن مفاعلتن فعولن"],["الهزج","مفاعيلن مفاعيلن"],["الرجز","مستفعلن مستفعلن مستفعلن"]];
+const X=[["المتنبي","الخَيلُ وَاللَيلُ وَالبَيداءُ تَعرِفُني","وَالسَيفُ وَالرُمحُ وَالقِرطاسُ وَالقَلَمُ"],["الشابي","إِذا الشَعبُ يَوماً أَرادَ الحَياةَ","فَلا بُدَّ أَن يَستَجيبَ القَدَر"],["شوقي","وُلِدَ الهُدى فَالكائِناتُ ضِياءُ","وَفَمُ الزَمانِ تَبَسُّمٌ وَثَناءُ"],["امرؤ القيس","قِفا نَبكِ مِن ذِكرى حَبيبٍ وَمَنزِلِ","بِسِقطِ اللِوى بَينَ الدَخولِ فَحَومَلِ"]];
+const tidy=s=>s.normalize("NFC").replace(/[ٱ]/g,"ا").replace(/ٰ|ـ/g,"").replace(/[^ء-غف-ْ\s]/g," ").replace(/\s+/g," ").trim();
+$("ex").innerHTML="<label>أمثلة</label>"+X.map((x,i)=>`<button data-i="${i}">${x[0]}</button>`).join("")+'<button id="clr">مسح</button>';
+const set=(a,b)=>{$("a").value=a;$("b").value=b;draw()};
+function split(){const m=$("a").value.split(/\s*(?:#|\*{1,}|\.{3,}|…|\t| {3,}|\/|\|)\s*/).filter(Boolean);if(m.length>1){$("a").value=m[0];$("b").value=m.slice(1).join(" ")}}
+function draw(){
+  const a=tidy($("a").value),b=tidy($("b").value),o=$("out");
+  if(!a&&!b){o.innerHTML='<p class="note">اكتب بيتًا، ويطلع بحره هنا مباشرة.</p>';return}
+  const s=b?a+"#"+b:a,{p,by}=bahr(s),two=by.map((v,i)=>[v,i]).filter(x=>x[1]!==p).sort((x,y)=>y[0]-x[0])[0][1];
+  const marks=(s.match(/[ً-ْ]/g)||[]).length/Math.max(1,(s.match(/[ء-ي]/g)||[]).length),short=!b||a.split(" ").length<2;
+  const beats=scan(s,p).map(h=>'<div class="h">'+h.map(w=>`<div class="w"><div class="bs">${[...w.o].map(c=>c==="1"?"<i></i>":'<i class="q"></i>').join("")}</div><span>${esc(w.t)}</span></div>`).join("")+"</div>").join("");
+  const t=`بيتي على بحر ${B[p][0]}، حسب برنامج حجمه 1011 بايت فقط:\n\n${$("a").value.trim()}\n${$("b").value.trim()}\n\nوش بحر بيتك؟`,u=location.origin+location.pathname;
+  o.innerHTML=beats+`<p class="key"><span class="bs"><i></i>متحرك</span><span class="bs"><i class="q"></i>ساكن</span><span>هذي قراءة البرنامج، وممكن يغلط في حرف</span></p>
+<p class="name">${B[p][0]}</p><p class="sub">${B[p][1]}</p>
+<p class="note">${short?"النتيجة أدق مع الشطرين كاملين. ":marks<.15?"البيت بدون تشكيل، فاحتمال الخطأ أعلى. تشكيل الكلمات المحيّرة يساعد. ":""}أقرب بحر بعده: ${B[two][0]}.</p>
+<div class="row"><a class="btn go" target="_blank" rel="noopener" href="https://x.com/intent/post?text=${encodeURIComponent(t)}&url=${encodeURIComponent(u)}">شارك النتيجة في X</a></div>`;
+}
+$("ex").onclick=e=>{const i=e.target.dataset.i;if(i)set(X[i][1],X[i][2]);else if(e.target.id==="clr"){set("","");$("a").focus()}};
+$("a").onpaste=e=>{const l=e.clipboardData.getData("text").split(/\n+/).map(x=>x.trim()).filter(Boolean);if(l.length>1){e.preventDefault();set(l[0],l[1])}};
+$("a").oninput=()=>{split();draw()};$("b").oninput=draw;
+set(X[0][1],X[0][2]);
+fetch("bahr1k.py").then(r=>r.text()).then(t=>$("src").textContent=t.replace(/[\x00-\x09\x0b-\x1f\x7f]/g,"·")).catch(()=>{});
+}
+</script>
+</body></html>

@@ -6,6 +6,8 @@
 
 **الفكرة:** كل بحر نمط من المتحرك والساكن. البرنامج يحوّل كل حرف إلى احتمالات (متحرك، ساكن، الاثنين، أو لا يُنطق)، ثم يحسب أي نمط يناسب الشطرين أكثر مع السماح بالزحافات.
 
+**[جرّب بيتك في المتصفح](https://thecodby.github.io/bahr-1kb/)**
+
 </div>
 
 ```python
@@ -53,7 +55,7 @@ Beat 90.93% in 1024 bytes. Python and numpy, no other files or network: read `s`
 
 Download `bahr1k.py` rather than copying its text: it contains control characters that copy and paste can damage.
 
-`engine.js` is the same calculation for the browser. It matched the Python program on all 9,029 verses compared.
+`engine.js` is the same calculation for the browser. It matched the Python program on all 9,029 verses compared. `scan.js` draws the most likely reading of each word on the [demo page](https://thecodby.github.io/bahr-1kb/); it does not affect the answer.
 
 Label ids: 0 saree, 1 kamel, 2 mutakareb, 3 mutadarak, 4 munsareh, 5 madeed, 6 mujtath, 7 ramal, 8 baseet, 9 khafeef, 10 taweel, 11 wafer, 12 hazaj, 13 rajaz.
 
